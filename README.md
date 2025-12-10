@@ -9,6 +9,21 @@ This repository documents the deployment of a **3-tier architecture** on AWS, co
 The setup ensures scalability, security, and high availability using VPC, Security Groups, Load Balancers, Auto Scaling Groups, and Route53.
 
 ---
+## 📂 Repository Structure
+```text
+aws-blue-green-deployment/
+|
+├── 3tier-app-deployment-aws-main/
+│     ├── application-code
+│           ├── apptier/
+│           ├── webtier/
+├── install.sh
+├── screenshots/
+│   ├── Images
+├── README.md
+└── architecture.png
+```
+---
 
 ## 🏗️ Architecture
 - **VPC**: Custom VPC (CIDR: 192.168.0.0/16) with 2 public and 4 private subnets.
@@ -86,23 +101,6 @@ Once deployed:
 - Access the application via the Route53 domain.
 - Web tier forwards requests to App tier through internal ALB.
 - App tier communicates with RDS MySQL database.
-
----
-
-## 📂 Repository Structure
-```text
-aws-blue-green-deployment/
-|
-├── 3tier-app-deployment-aws-main/
-│     ├── application-code
-│           ├── apptier/
-│           ├── webtier/
-├── install.sh
-├── screenshots/
-│   ├── Images
-├── README.md
-└── architecture.png
-```
 
 ---
 
